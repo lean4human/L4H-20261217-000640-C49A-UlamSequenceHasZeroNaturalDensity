@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-000640-C49A-UlamSequenceHasZeroNaturalDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "68e6267a68a1b2ff2dfd21d82ddba1b58b328785d1a066702b7d8d75e65d88f8",
+      "source": {
+        "revision": "39036a3054f695d749ddd83493dc0a947294d177",
+        "path": "README.md",
+        "sha256": "1c5575af99f996a84fa3ff648546c8e49cf90ac54b8cdac5986bda871b5992bd",
+        "authors": [
+          "Stanisław Ulam"
+        ],
+        "locator": "Printed page 53 (PDF page 49), paragraph beginning “Ulam has raised the following problem”, the question about density zero.",
+        "prior_credit": "Stanisław Ulam posed this question. Paul Erdős and Ronald L. Graham recorded it in 1980. The Formal Conjectures Authors recorded a Lean statement of this subquestion."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $U=\\{a_n:n\\ge 1\\}$ be the set of values of the Ulam sequence. Does it have natural density zero, that is, does $\\displaystyle\\lim_{N\\to\\infty}\\frac{\\#\\{m\\in U:m<N\\}}{N}=0$ as $N$ runs through the positive integers?",
+          "title": "Zero natural density of the Ulam sequence",
+          "value": "This target expresses the density question as a limit of the fraction of integers below a cutoff that occur in the greedy sequence."
+        },
+        "zh": {
+          "statement": "令 $U=\\{a_n:n\\ge 1\\}$ 为乌拉姆序列各项组成的集合。其自然密度是否为零？也就是说，当 $N$ 取正整数时，是否有 $\\displaystyle\\lim_{N\\to\\infty}\\frac{\\#\\{m\\in U:m<N\\}}{N}=0$？",
+          "title": "乌拉姆序列的自然密度为零",
+          "value": "这个目标用一个比例的极限表达密度问题。该比例衡量低于给定上界的整数中，有多少出现在这条贪心序列里。"
+        }
+      }
+    }
+  }
 }
